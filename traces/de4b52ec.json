@@ -1,0 +1,1 @@
+{"trace_id": "de4b52ec", "timestamp": "2026-04-28T07:01:23Z", "name": "Password match + length validation", "input": {"query": "password validation"}, "output": {"validation": "password.length >= 8 && password === confirmPassword"}, "metadata": {"provider": "minimax", "latency": 6.6, "cost": 0.00023}}

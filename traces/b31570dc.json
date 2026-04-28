@@ -1,0 +1,1 @@
+{"trace_id": "b31570dc", "timestamp": "2026-04-28T07:04:10Z", "name": "Line-by-line handleSubmit breakdown", "input": {"query": "handleSubmit explanation"}, "output": {"explanation": "handleSubmit is a form handler that prevents default..."}, "metadata": {"provider": "minimax", "latency": 7.1, "cost": 0.00088}}
